@@ -19,8 +19,12 @@ Base de ventas de TechWorld (82 registros, `ventas_techworld.csv`), limpiada en 
 ## Modelo
 `LinearRegression` de scikit-learn, entrenado solo con el conjunto de entrenamiento (`fit` sobre `X_train`, `y_train`).
 
- Train 0.023
-  Test -0.139
+## Resultados (R²)
+
+| Conjunto | Score |
+|----------|-------|
+| Train    | 0.023 |
+| Test     | -0.139 |
 
   ## Conclusión
 Ambos scores son muy bajos, por lo que el modelo presenta **subajuste (underfitting)**: no logra aprender la relación entre las variables. En test, el score negativo indica que predice peor que usar siempre el precio promedio. La edad del cliente casi no explica el precio, que depende sobre todo del tipo de producto.
